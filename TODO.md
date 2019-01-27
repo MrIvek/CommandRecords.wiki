@@ -1,5 +1,5 @@
 - [x] **Command records**
 - [ ] **Add config.yml file**
 - [ ] **Add Enable/Disable command records**
-- [ ] **Add Chat Records**
+- [x] **Add Chat Records**
 - [ ] **Add few in game commands**
