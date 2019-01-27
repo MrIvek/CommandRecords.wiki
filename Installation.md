@@ -5,7 +5,9 @@
 
 #### Fix errors
 After you started/reloaded the Minecraft server plugin will create folder CommandRecords inside plugins folder and
-file called log.txt inside CommandRecords folder.
+the file called log.txt inside CommandRecords folder.
 
 If you are missing folder CommandRecords and file log.txt you can make on your own.
+
+
   
