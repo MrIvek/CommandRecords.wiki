@@ -1,5 +1,5 @@
 - [x] **Command Logs**
-- [x] **Console show chat, command disable**
+- [ ] **Console show chat, command disable**
 - [ ] **Add config.yml file**
 - [x] **Chat Logs**
 - [ ] **In game commands**
