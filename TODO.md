@@ -1,5 +1,6 @@
-- [x] **Command records**
+- [x] **Command Logs**
 - [ ] **Add config.yml file**
-- [ ] **Add Enable/Disable command records**
-- [x] **Add Chat Records**
-- [ ] **Add few in game commands**
+- [x] **Chat Logs**
+- [ ] **In game commands**
+- [ ] **Web support**
+- [ ] **MySQL support**
