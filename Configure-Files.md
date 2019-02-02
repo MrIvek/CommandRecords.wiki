@@ -6,14 +6,12 @@
 log:
   chat:
     enabled: true
-    display: '%date% %time% %player_name%: %message%'
-    date-format: 'yyyy-MM-dd'
-    time-format: 'hh:mm:ss a'
+    display: '%date% %player_name%: %message%'
+    format: 'yyyy-MM-dd hh:mm:ss a'
   commands:
     enabled: true
-    display: '%date% %time% %player% %command%'
-    date-format: 'yyyy-MM-dd'
-    time-format: 'hh:mm:ss a'
+    display: '%date% %player% %command%'
+    format: 'yyyy-MM-dd hh:mm:ss a'
 ````
 **Formating date and time**
 ````
